@@ -9,8 +9,7 @@
 ## <a name="direct"></a>Directory Structure
 * `src` is a folder containing Python source code.
 * `Square.py` Python source code.
-* `Ship.py` Python source code.
-* `Play.py` Python source code. 
+* `Play.py` Python source code. Used to run the game. 
 * `Game.py` Python source code.
 * `Player.py` Python source code.
 * `Board.py` Python source code.
@@ -21,21 +20,31 @@
     - register_hit: registers a hit at the coordinate specified
     - put_boat: places a ship at the coordinate specified
     - get_choose: returns the previously used coordinate
+    - get_player_board_string: returns string representation of the players game board
+    - get_target_board_string: returns string representation of the opponents game board
 
-* The `Square` class represents a single coordinate in a Board object.
+* The `Square` class represents a single coordinate in a Board object. Contains data relating to a the contents of the coordinate
     - give_boomed: sets the tiles boom value to true
     - get_status: returns the a string representing the statues of the coordinate
 
-* The `Ships` class represents a single ship.
-    - hit: records a hit for the ship at coordinate specifed
-
 * The `Player` class stores data and logic for a player.
-    - run: uses an object (clock) to help track time and control the game's frame rate
-    - restart_flipsies: restarts Flipsies and displays a new, unfilled board
+    - ask_for_coordinates: asks the player to input a coordinate
+    - get_random_coordinates: generate random ship coordinate for CPU
+    - place_ship: registers a ship at the specified coordinate
+    - place_ship_randomly: registers a ship at a random coordinate for a CPU
+    - select_target: asks the player to input the desired coordinate to hit
+    - make_move: makes a move for the player at the specified coordinate
+    - make_random_move: makes a random move for a CPU
+
+* The `Game` class stores the data and logic for a Shooty Boats game.
+    - run_game: used to actually run game
+
+ 
+
 
 ## <a name="extend"></a>How to extend the game
 
-These are four ways that anyone can extend Flipsies. However, there are many more possibilities if given enough time. 
+Here are some ways you can extend Shooty Boats.
 
 **Option 1: Fully Implement Human vs Human**
 - Make player abstract and seperate the cpu and human players 
