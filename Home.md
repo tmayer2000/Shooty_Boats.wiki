@@ -8,12 +8,12 @@
 
 ## <a name="direct"></a>Directory Structure
 * `src` is a folder containing Python source code.
-* `Square.py` contains Python source code.
-* `Ship.py` contains Python source code.
-* `Play.py` contains Python source code. 
-* `Game.py` contains Python source code.
-* `Player.py` contains Python source code.
-* `Board.py` contains Python source code.
+* `Square.py` Python source code.
+* `Ship.py` Python source code.
+* `Play.py` Python source code. 
+* `Game.py` Python source code.
+* `Player.py` Python source code.
+* `Board.py` Python source code.
 * `LICENSE.txt` is a text file containing the game's license.
 
 ## <a name="classes"></a>Classes and methods
