@@ -14,7 +14,7 @@
 * `Game.py` contains Python source code.
 * `Player.py` contains Python source code.
 * `Board.py` contains Python source code.
-* `License.txt` is a text file containing the game's license.
+* `LICENSE.txt` is a text file containing the game's license.
 
 ## <a name="classes"></a>Classes and methods
 * The `Board` class contains the data of the current board.
