@@ -8,7 +8,7 @@
 
 ## <a name="direct"></a>Directory Structure
 * `src` is a folder containing Python source code.
-* `Square.py`
+* `Square.py` contains Python source code.
 * `Ship.py` contains Python source code.
 * `Play.py` contains Python source code. 
 * `Game.py` contains Python source code.
