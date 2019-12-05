@@ -38,6 +38,9 @@
 
 * The `Game` class stores the data and logic for a Shooty Boats game.
     - run_game: used to actually run game
+    - run_battle_stage: runs the 2nd stage of the game
+    - run_ship_placing_stage: runs the 1st stage of the game
+    - is_game_over: checks if the game is over
 
  
 
